@@ -1,0 +1,7 @@
+{
+  "name": "Jaipur Fitness Iconic - SaaS Gym Management",
+  "description": "A comprehensive multi-tenant SaaS platform for gym management, featuring role-based dashboards for admins, trainers, and members.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
